@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+.col{
+    display: flex;
+    flex-direction: column;
+}
+button{
+    padding: 20px;
+    border: none;
+    margin-top: 10px;
+}
+.yellow{
+    background-color: yellow;
+}
+.Red{
+    background-color: rgb(154, 12, 12);
+    color: white;
+}
+.blue{
+    background-color: rgb(8, 8, 107);
+    color: white;
+}
+.grey{
+    background-color: darkgray;
+}
+.black{
+    background-color: black;
+    color: white;
+}
+.purple{
+    background-color: purple;
+    color: white;
+}
