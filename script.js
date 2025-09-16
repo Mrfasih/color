@@ -9,7 +9,6 @@ const reloadbutton =document.querySelector(".reload");
 reloadbutton.addEventListener("click",()=>{
     window.location.reload();
 })
-
 yellowbutton.addEventListener("click",()=>{
     document.body.style.backgroundColor="yellow";
 })

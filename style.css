@@ -3,6 +3,9 @@
     margin: 0;
     box-sizing: border-box;
 }
+body{
+    background-color: wheat;
+}
 .container{
     display: flex;
     justify-content: center;
@@ -39,5 +42,9 @@ button{
 }
 .purple{
     background-color: purple;
+    color: white;
+}
+.reload{
+    background-color: green;
     color: white;
 }
